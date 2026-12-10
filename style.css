@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+background: #100909;
+color: #ffffff;
+font-family: Arial, sans-serif;
+}
+
+header {
+background: #250909;
+text-align: center;
+padding: 35px 15px;
+border-bottom: 2px solid #a00000;
+}
+
+header h1 {
+font-size: 34px;
+letter-spacing: 3px;
+}
+
+header h1 span {
+color: #d00000;
+}
+
+header p {
+color: #bbbbbb;
+font-size: 11px;
+letter-spacing: 3px;
+margin-top: 8px;
+}
+
+nav {
+background: #190909;
+display: flex;
+justify-content: center;
+gap: 30px;
+padding: 18px 10px;
+flex-wrap: wrap;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #ff3333;
+}
+
+main {
+max-width: 1000px;
+margin: auto;
+padding: 25px 18px;
+}
+
+section {
+margin-bottom: 35px;
+}
+
+section h2 {
+color: #ff3333;
+border-bottom: 1px solid #650000;
+padding-bottom: 12px;
+margin-bottom: 18px;
+}
+
+.welcome {
+background: #250d0d;
+padding: 35px 20px;
+text-align: center;
+border-radius: 6px;
+}
+
+.welcome h2 {
+border: none;
+}
+
+.card {
+background: #211313;
+padding: 22px;
+border-left: 3px solid #b00000;
+border-radius: 5px;
+margin-top: 15px;
+}
+
+.card h3 {
+margin-bottom: 10px;
+}
+
+section p {
+color: #cccccc;
+line-height: 1.7;
+}
+
+footer {
+background: #250909;
+text-align: center;
+padding: 22px;
+color: #aaaaaa;
+font-size: 13px;
+border-top: 1px solid #650000;
+  }
